@@ -110,5 +110,3 @@ This project demonstrates the core principles of blockchain technology: hashing,
 ***
 
 
-
-Would you like me to add a section showing **screenshots and usage GIFs** for GitHub display? It can make your README more visually engaging.
